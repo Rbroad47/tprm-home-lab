@@ -1,10 +1,12 @@
 # Third-Party Risk Management (TPRM) Home Lab
 
+![TPRM Home Lab, Week 1](images/title-image.png)
+
 A four-week portfolio project that builds a complete third-party risk management program for **Bayshore Ridge Financial**, a fictional Tampa-based wealth-management firm and SEC-registered investment adviser (about 400 employees).
 
 > **Portfolio notice:** Bayshore Ridge Financial and every vendor in this repo are fictional. All names, scores, and results are illustrative and were created to demonstrate GRC skills.
 
-📝 **Write-up:** [Building a Third-Party Risk Program from Scratch, Week 1](MEDIUM_URL_HERE) on Medium  
+📝 **Write-up:** [Building a Third-Party Risk Program from Scratch, Week 1](https://medium.com/@rbroad47/building-a-third-party-risk-program-from-scratch-week-1-policy-and-vendor-tiering-35041e666928) on Medium  
 👤 **Author:** Russell "Dusty" Broad, CISA, Security+ · [Medium](https://medium.com/@rbroad47)
 
 ---
@@ -38,6 +40,8 @@ Most breaches that reach the news start at a vendor. Regulators now expect firms
 ### 2. Vendor Inventory & Risk Tiering
 [`vendor-inventory/Vendor_Inventory_and_Risk_Tiering.xlsx`](vendor-inventory/Vendor_Inventory_and_Risk_Tiering.xlsx) · [CSV](vendor-inventory/vendor_inventory.csv)
 
+![Vendor inventory](images/vendor-inventory.png)
+
 Sixteen fictional vendors scored on five weighted factors:
 
 | Factor | Weight |
@@ -68,7 +72,11 @@ The weighted score (1.00–4.00) sets the tier. Formulas also apply two override
 tprm-home-lab/
 ├── README.md
 ├── images/
-│   └── vendor-lifecycle.png
+│   ├── title-image.png
+│   ├── vendor-lifecycle.png
+│   ├── vendor-inventory.png
+│   ├── scoring-weights.png
+│   └── tier-thresholds.png
 ├── policy/
 │   ├── TPRM_Policy_and_Procedure.md
 │   └── TPRM_Policy_and_Procedure.docx
