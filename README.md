@@ -7,6 +7,7 @@ A four-week portfolio project that builds a complete third-party risk management
 > **Portfolio notice:** Bayshore Ridge Financial and every vendor in this repo are fictional. All names, scores, and results are illustrative and were created to demonstrate GRC skills.
 
 📝 **Write-up:** [Building a Third-Party Risk Program from Scratch, Week 1](https://medium.com/@rbroad47/building-a-third-party-risk-program-from-scratch-week-1-policy-and-vendor-tiering-35041e666928) on Medium
+📝 **Week 2 write-up:** [Building a Third-Party Risk Program from Scratch, Week 2: Scoring How Well Vendors Control Their Risk](https://medium.com/@rbroad47/building-a-third-party-risk-program-from-scratch-week-2-scoring-how-well-vendors-control-their-c8a95cdbbc72) on Medium
 👤 **Author:** Russell "Dusty" Broad, CISA, Security+ · [Medium](https://medium.com/@rbroad47)
 
 ---
