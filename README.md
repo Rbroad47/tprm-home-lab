@@ -6,7 +6,8 @@ A four-week portfolio project that builds a complete third-party risk management
 
 > **Portfolio notice:** Bayshore Ridge Financial and every vendor in this repo are fictional. All names, scores, and results are illustrative and were created to demonstrate GRC skills.
 
-📝 **Write-up:** [Building a Third-Party Risk Program from Scratch, Week 1](https://medium.com/@rbroad47/building-a-third-party-risk-program-from-scratch-week-1-policy-and-vendor-tiering-35041e666928) on Medium  
+📝 **Write-up:** [Building a Third-Party Risk Program from Scratch, Week 1](https://medium.com/@rbroad47/building-a-third-party-risk-program-from-scratch-week-1-policy-and-vendor-tiering-35041e666928) on Medium
+📝 **Week 2 write-up:** [Building a Third-Party Risk Program from Scratch, Week 2: Scoring How Well Vendors Control Their Risk](https://medium.com/@rbroad47/building-a-third-party-risk-program-from-scratch-week-2-scoring-how-well-vendors-control-their-c8a95cdbbc72) on Medium
 👤 **Author:** Russell "Dusty" Broad, CISA, Security+ · [Medium](https://medium.com/@rbroad47)
 
 ---
@@ -20,8 +21,8 @@ Most breaches that reach the news start at a vendor. Regulators now expect firms
 | Week | Deliverables | Status |
 | --- | --- | --- |
 | 1 | TPRM policy and procedure; vendor inventory with inherent-risk tiering | ✅ Complete |
-| 2 | Vendor security questionnaire (full and lite) and control-effectiveness scoring | 🔜 Next |
-| 3 | Assessments of the four Tier 1 vendors; findings, remediation, and exception logs | Planned |
+| 2 | Vendor security questionnaire (full and lite) and control-effectiveness scoring | ✅ Complete |
+| 3 | Assessments of the four Tier 1 vendors; findings, remediation, and exception logs | 🔜 Next |
 | 4 | Executive risk dashboard and program summary | Planned |
 
 ## Week 1 deliverables
@@ -66,6 +67,29 @@ The weighted score (1.00–4.00) sets the tier. Formulas also apply two override
 - **Harbor Shred Co.** (document destruction) scores 2.20, which is Moderate. It handles paper with client NPI, so the data-sensitivity override floors it at **Tier 2**. A pure weighted score would have under-tiered it.
 - **Evergreen Facilities** (janitorial) scores 1.70, which is Low. Its crew has after-hours access to an office with paper client files, so GRC raised it to **Tier 3** and recorded the reason, as the policy requires.
 
+## Week 2 deliverables
+
+Week 1 measured how much risk each vendor brings in (inherent risk). Week 2 measures how well each vendor controls it, then combines the two into a residual risk rating.
+
+### 3. Vendor Security Questionnaire
+[`questionnaire/Vendor_Security_Questionnaire.md`](questionnaire/Vendor_Security_Questionnaire.md) · [CSV](questionnaire/vendor_questionnaire.csv)
+
+- 40 questions across eight domains for Tier 1 and Tier 2 vendors
+- A 13-question lite version for Tier 3 vendors
+- Four key controls (MFA, encryption at rest, 72-hour breach notice, critical patching within SLA)
+- Every answer uses a 0-3 scale that separates "we do this" from "here is the evidence"
+
+### 4. Control-Effectiveness Scoring
+[`scoring/Control_Effectiveness_Scoring_Methodology.md`](scoring/Control_Effectiveness_Scoring_Methodology.md) · [Workbook](scoring/Control_Effectiveness_Scoring.xlsx)
+
+- Eight weighted domains, with data protection weighted highest at 20%
+- Residual risk = inherent risk x (1 - 0.60 x control effectiveness)
+- A key-control gate: any key control scoring 0 rates the vendor High, whatever the average says
+
+![Week 2 scoring results](images/week2-scoring-results.png)
+
+The worked example is a sample vendor with 74.3% control effectiveness and a residual score of 1.88, which would look Low. It scored 0 on the 72-hour breach notice, so the gate rates it **High**.
+
 ## Repo structure
 
 ```
@@ -76,13 +100,20 @@ tprm-home-lab/
 │   ├── vendor-lifecycle.png
 │   ├── vendor-inventory.png
 │   ├── scoring-weights.png
-│   └── tier-thresholds.png
+│   ├── tier-thresholds.png
+│   └── week2-scoring-results.png
 ├── policy/
 │   ├── TPRM_Policy_and_Procedure.md
 │   └── TPRM_Policy_and_Procedure.docx
-└── vendor-inventory/
-    ├── Vendor_Inventory_and_Risk_Tiering.xlsx
-    └── vendor_inventory.csv
+├── vendor-inventory/
+│   ├── Vendor_Inventory_and_Risk_Tiering.xlsx
+│   └── vendor_inventory.csv
+├── questionnaire/
+│   ├── Vendor_Security_Questionnaire.md
+│   └── vendor_questionnaire.csv
+└── scoring/
+    ├── Control_Effectiveness_Scoring_Methodology.md
+    └── Control_Effectiveness_Scoring.xlsx
 ```
 
 ## Related projects

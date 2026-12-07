@@ -1,0 +1,41 @@
+Question ID,Domain,Domain weight (%),Question,In lite version,Key control
+GOV-1,Governance & Risk Management,10,"Does the vendor maintain a board- or executive-approved information security policy, reviewed at least annually?",Y,N
+GOV-2,Governance & Risk Management,10,Is there a named individual accountable for information security (CISO or equivalent)?,N,N
+GOV-3,Governance & Risk Management,10,Does the vendor run a documented risk assessment at least annually and track remediation?,N,N
+GOV-4,Governance & Risk Management,10,"Does the vendor hold an independent attestation (SOC 2 Type II, ISO 27001) covering the in-scope service?",Y,N
+GOV-5,Governance & Risk Management,10,Are employees and contractors background-checked and trained on security at hire and annually?,N,N
+IAM-1,Access Control & Identity,15,"Is multi-factor authentication required for all remote, privileged, and administrative access?",Y,Y
+IAM-2,Access Control & Identity,15,Is access granted on least privilege and reviewed at least quarterly?,Y,N
+IAM-3,Access Control & Identity,15,Is access removed within one business day of termination or role change?,N,N
+IAM-4,Access Control & Identity,15,"Are privileged accounts separately managed, logged, and monitored?",N,N
+IAM-5,Access Control & Identity,15,Does the client's data stay logically separated from other customers' data?,N,N
+DAT-1,Data Protection & Encryption,20,Is client data encrypted at rest using current industry-standard algorithms?,Y,Y
+DAT-2,Data Protection & Encryption,20,Is client data encrypted in transit (TLS 1.2 or higher) on all external connections?,Y,N
+DAT-3,Data Protection & Encryption,20,Are encryption keys managed under documented procedures with restricted access and rotation?,N,N
+DAT-4,Data Protection & Encryption,20,Is there a documented data retention and secure-disposal process that covers backups?,N,N
+DAT-5,Data Protection & Encryption,20,"Is client data kept out of non-production environments, or masked when it is used there?",N,N
+INC-1,Incident Response & Breach Notification,15,Does the vendor maintain a tested incident response plan with defined roles?,Y,N
+INC-2,Incident Response & Breach Notification,15,Is the vendor contractually able to notify the client of a confirmed breach within 72 hours?,Y,Y
+INC-3,Incident Response & Breach Notification,15,Is 24x7 security monitoring (SIEM or managed detection) in place for in-scope systems?,N,N
+INC-4,Incident Response & Breach Notification,15,"Has the incident response plan been exercised in the last 12 months, with lessons captured?",N,N
+INC-5,Incident Response & Breach Notification,15,Does the vendor disclose past security incidents that affected customers in the last 3 years?,N,N
+VUL-1,Vulnerability & Patch Management,10,Are authenticated vulnerability scans run at least monthly on in-scope systems?,Y,N
+VUL-2,Vulnerability & Patch Management,10,Are critical vulnerabilities patched within a defined SLA (for example 15 days)?,Y,Y
+VUL-3,Vulnerability & Patch Management,10,"Is an independent penetration test performed at least annually, with findings tracked to closure?",N,N
+VUL-4,Vulnerability & Patch Management,10,Are endpoints protected by EDR with central management?,N,N
+VUL-5,Vulnerability & Patch Management,10,"Is a secure development lifecycle followed, including code review and dependency scanning?",N,N
+BCP-1,Business Continuity & Disaster Recovery,10,Is there a documented BCP/DR plan covering the in-scope service with defined RTO and RPO?,Y,N
+BCP-2,Business Continuity & Disaster Recovery,10,"Is the DR plan tested at least annually, with results shared on request?",N,N
+BCP-3,Business Continuity & Disaster Recovery,10,"Are backups encrypted, stored off-site, and restore-tested?",N,N
+BCP-4,Business Continuity & Disaster Recovery,10,Do key systems run across more than one availability zone or site?,N,N
+BCP-5,Business Continuity & Disaster Recovery,10,Does the vendor commit to service levels that match the client's recovery needs?,N,N
+FPM-1,Fourth-Party Management,10,Does the vendor keep an inventory of subcontractors that touch client data?,Y,N
+FPM-2,Fourth-Party Management,10,Are subcontractors assessed before onboarding and reassessed on a defined cycle?,N,N
+FPM-3,Fourth-Party Management,10,Do subcontractor contracts flow down the same security and breach-notice terms?,N,N
+FPM-4,Fourth-Party Management,10,Will the vendor notify the client before adding or replacing a subcontractor?,N,N
+FPM-5,Fourth-Party Management,10,Does the vendor have an exit plan for returning or destroying client data at contract end?,N,N
+PRV-1,Privacy & Regulatory Compliance,10,"Does the vendor have a privacy program covering client NPI, with a named owner?",Y,N
+PRV-2,Privacy & Regulatory Compliance,10,"Is client data processed only for the contracted purpose, and never sold or shared?",N,N
+PRV-3,Privacy & Regulatory Compliance,10,Does the vendor support audit and information requests from the client and its regulators?,N,N
+PRV-4,Privacy & Regulatory Compliance,10,Is client data stored and processed only in approved geographic locations?,N,N
+PRV-5,Privacy & Regulatory Compliance,10,Does the vendor carry cyber liability insurance with limits that fit the contract?,N,N
